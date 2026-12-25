@@ -1,0 +1,1017 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+      
+        <link rel="prev" href="../model/">
+      
+      
+        <link rel="next" href="../verification/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>API гостиницы - Веб-программирование. Андреевский Иван. К3339</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#api" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Веб-программирование. Андреевский Иван. К3339" class="md-header__button md-logo" aria-label="Веб-программирование. Андреевский Иван. К3339" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Веб-программирование. Андреевский Иван. К3339
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              API гостиницы
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Веб-программирование. Андреевский Иван. К3339" class="md-nav__button md-logo" aria-label="Веб-программирование. Андреевский Иван. К3339" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Веб-программирование. Андреевский Иван. К3339
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Главная
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr1/report/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../lr2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЛР3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    ЛР3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Отчёт
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice31/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3.1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice32/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3.2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../model/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Модель данных
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API гостиницы
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    API гостиницы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Содержание
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#djoser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Авторизация Djoser
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#crud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CRUD таблиц
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Вложенные объекты
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Поселение и выселение
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Увольнение и смена расписания
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Аналитические запросы
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Квартальный отчёт
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../verification/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Проверка
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="api">API гостиницы<a class="headerlink" href="#api" title="Permanent link">&para;</a></h1>
+<p>Базовый адрес при локальном запуске: <code>http://127.0.0.1:8003</code>. Данные передаются в JSON. URL завершаются <code>/</code>.</p>
+<h2 id="djoser">Авторизация Djoser<a class="headerlink" href="#djoser" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>URL</th>
+<th>Данные</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>POST</td>
+<td>/auth/users/</td>
+<td>username, password, re_password</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/auth/token/login/</td>
+<td>username, password; ответ <code>auth_token</code></td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/auth/token/logout/</td>
+<td>Токен в заголовке; отзыв токена</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/auth/users/me/</td>
+<td>Текущий пользователь</td>
+</tr>
+</tbody>
+</table>
+<p>Токен передаётся как <code>Authorization: Token &lt;auth_token&gt;</code>. Дополнительно работает SessionAuthentication для browsable API. В браузере войдите через <code>/api-auth/login/</code> или <code>/admin/</code>.</p>
+<p>Регистрация открыта и не выдаёт права администратора. Для <code>/api/</code> требуется <code>is_staff=True</code>. Локального сотрудника создаёт <code>python scripts/demo_admin.py</code>, собственную учётную запись — <code>python manage.py createsuperuser</code>. Реквизиты учебного администратора в <code>.local/access.txt</code>.</p>
+<h2 id="crud">CRUD таблиц<a class="headerlink" href="#crud" title="Permanent link">&para;</a></h2>
+<p>Каждый ресурс поддерживает GET списка, POST создания, GET объекта, PUT полного обновления, PATCH частичного и DELETE удаления.</p>
+<table>
+<thead>
+<tr>
+<th>Ресурс</th>
+<th>URL списка</th>
+<th>Поля записи</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Этажи</td>
+<td>/api/floors/</td>
+<td>number</td>
+</tr>
+<tr>
+<td>Типы номеров</td>
+<td>/api/room-types/</td>
+<td>name, capacity, daily_price</td>
+</tr>
+<tr>
+<td>Номера</td>
+<td>/api/rooms/</td>
+<td>number, floor, room_type, phone</td>
+</tr>
+<tr>
+<td>Клиенты</td>
+<td>/api/guests/</td>
+<td>passport_number, last_name, first_name, patronymic</td>
+</tr>
+<tr>
+<td>Заселения</td>
+<td>/api/stays/</td>
+<td>room, check_in, check_out, daily_rate, occupants</td>
+</tr>
+<tr>
+<td>Гости заселения</td>
+<td>/api/stay-guests/</td>
+<td>stay, guest, origin_city</td>
+</tr>
+<tr>
+<td>Служащие</td>
+<td>/api/employees/</td>
+<td>last_name, first_name, patronymic, hired_on, dismissed_on</td>
+</tr>
+<tr>
+<td>График уборки</td>
+<td>/api/cleaning-schedules/</td>
+<td>employee, floor, weekday, valid_from, valid_to</td>
+</tr>
+</tbody>
+</table>
+<p>Объект доступен по <code>/{id}/</code> после URL ресурса. FK передаются как числовые id. <code>id</code> генерируется сервером. Необязательные nullable-поля перечислены в <a href="../model/">описании модели</a>. <code>daily_rate</code> можно опустить при создании заселения; <code>occupants</code> при создании обязателен. Цены передавайте десятичной строкой, например <code>"3500.00"</code>.</p>
+<p>Списки возвращают <code>{count, next, previous, results}</code>, по 20 объектов, следующая страница <code>?page=2</code>. Чтение объекта и actions возвращают объект без обёртки пагинации. Все аналитические выборки возвращаются целиком.</p>
+<p>Коды: 200 чтение/изменение; 201 создание; 204 удаление; 400 неверные данные/бизнес-ограничение; 401 нет действительного токена; 403 недостаточно прав или ошибка CSRF для сессии; 404 неизвестный id; 409 удаление записи с защищённой историей или конфликт ограничения БД.</p>
+<h2 id="_1">Вложенные объекты<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p><code>GET /api/rooms/{id}/</code> возвращает <code>stays</code> — 1:N, а также <code>floor_details</code> и <code>type_details</code>.</p>
+<p><code>GET /api/stays/{id}/</code> возвращает <code>guests</code> — M:N с полными полями клиента и <code>memberships</code> — записи stay_guest с городом прибытия. Поля <code>stays</code>, <code>guests</code>, <code>memberships</code>, <code>*_details</code> доступны для чтения; менять связи нужно через id или <code>occupants</code>.</p>
+<p>В <code>hotels/serializers.py</code> поля для чтения и записи разделены. Фрагмент сериализатора заселения:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="k">class</span><span class="w"> </span><span class="nc">StaySerializer</span><span class="p">(</span><span class="n">serializers</span><span class="o">.</span><span class="n">ModelSerializer</span><span class="p">):</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n">guests</span> <span class="o">=</span> <span class="n">GuestSerializer</span><span class="p">(</span><span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">read_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n">occupants</span> <span class="o">=</span> <span class="n">OccupantInputSerializer</span><span class="p">(</span><span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">write_only</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">required</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">allow_empty</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n">memberships</span> <span class="o">=</span> <span class="n">StayGuestSerializer</span><span class="p">(</span><span class="n">many</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">read_only</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+</code></pre></div>
+<p>При чтении клиент получает список гостей и сведения о каждом заселённом через промежуточную таблицу. При создании он передаёт идентификаторы гостей и города в <code>occupants</code>. При частичном обновлении можно оставить состав гостей без изменений.</p>
+<h2 id="_2">Поселение и выселение<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p><code>POST /api/stays/</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="p">{</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="w">  </span><span class="nt">"room"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="w">  </span><span class="nt">"check_in"</span><span class="p">:</span><span class="w"> </span><span class="s2">"2026-02-01"</span><span class="p">,</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="w">  </span><span class="nt">"check_out"</span><span class="p">:</span><span class="w"> </span><span class="kc">null</span><span class="p">,</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a><span class="w">  </span><span class="nt">"occupants"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="w">    </span><span class="p">{</span><span class="nt">"guest"</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w"> </span><span class="nt">"origin_city"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Москва"</span><span class="p">},</span>
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a><span class="w">    </span><span class="p">{</span><span class="nt">"guest"</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="nt">"origin_city"</span><span class="p">:</span><span class="w"> </span><span class="s2">"Казань"</span><span class="p">}</span>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="w">  </span><span class="p">]</span>
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="p">}</span>
+</code></pre></div>
+<p>Укажите свободный номер и id существующих клиентов. Для незавершённого заселения передайте <code>check_out: null</code> или опустите его. Даты примерные; номер не должен иметь пересечений, клиенты не должны проживать в других номерах на эти даты. При ошибке любой участник операции откатывается вместе с заселением.</p>
+<p><code>POST /api/stays/{id}/checkout/</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="p">{</span><span class="nt">"date"</span><span class="p">:</span><span class="s2">"2026-02-04"</span><span class="p">}</span>
+</code></pre></div>
+<p>Повторное выселение даёт 400. В этой модели все гости одного заселения выселяются вместе. Для исправления дат/тарифа используйте PATCH заселения. Для исправления состава передайте полный новый <code>occupants</code> в PATCH. Прямой перенос stay_guest в другое заселение запрещён.</p>
+<h2 id="_3">Увольнение и смена расписания<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>Приём: <code>POST /api/employees/</code> с ФИО и hired_on.</p>
+<p><code>POST /api/employees/{id}/dismiss/</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="p">{</span><span class="nt">"date"</span><span class="p">:</span><span class="s2">"2026-03-01"</span><span class="p">}</span>
+</code></pre></div>
+<p>Закрывает назначения и фиксирует dismissed_on. Повторное увольнение даёт 400. Даты увольнения и окончания назначения не включаются в период работы.</p>
+<p><code>POST /api/employees/{id}/schedule/</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="p">{</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="w">  </span><span class="nt">"effective_from"</span><span class="p">:</span><span class="s2">"2026-02-01"</span><span class="p">,</span>
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="w">  </span><span class="nt">"slots"</span><span class="p">:[{</span><span class="nt">"weekday"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"floor"</span><span class="p">:</span><span class="mi">1</span><span class="p">},{</span><span class="nt">"weekday"</span><span class="p">:</span><span class="mi">3</span><span class="p">,</span><span class="nt">"floor"</span><span class="p">:</span><span class="mi">2</span><span class="p">}]</span>
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a><span class="p">}</span>
+</code></pre></div>
+<p>Это полный новый недельный график с выбранной даты, а не добавление к старому. Пустой <code>slots</code> снимает все назначения с даты. День недели: 1 — понедельник, 7 — воскресенье. Прежняя история сохраняется.</p>
+<h2 id="_4">Аналитические запросы<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>GET URL</th>
+<th>Параметры</th>
+<th>Ответ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/api/analytics/room-history/</td>
+<td>room_id, start, end</td>
+<td>Заселения номера с полными гостями за период</td>
+</tr>
+<tr>
+<td>/api/analytics/city-guests/</td>
+<td>city</td>
+<td>client_count и список уникальных клиентов из города</td>
+</tr>
+<tr>
+<td>/api/analytics/cleaners/</td>
+<td>guest_id, date; необязательный weekday</td>
+<td>Ответственные за уборку этажа номера клиента в эту дату</td>
+</tr>
+<tr>
+<td>/api/analytics/vacancies/</td>
+<td>Необязательная date (по умолчанию сегодня)</td>
+<td>free_rooms и список свободных номеров</td>
+</tr>
+<tr>
+<td>/api/analytics/concurrent-guests/</td>
+<td>guest_id, start, end</td>
+<td>Клиенты, жившие одновременно с заданным, и их города</td>
+</tr>
+</tbody>
+</table>
+<p><code>start</code> включается, <code>end</code> не включается. Даты в формате YYYY-MM-DD. Для cleaners дата нужна, чтобы правильно выбрать историческое расписание; если указан weekday, он должен совпадать с датой. Если клиент в эту дату не проживал, возвращается пустой список назначений.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>/api/analytics/room-history/?room_id=1&amp;start=2026-01-01&amp;end=2026-02-01
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>/api/analytics/city-guests/?city=Москва
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>/api/analytics/cleaners/?guest_id=1&amp;date=2026-01-01&amp;weekday=4
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>/api/analytics/vacancies/?date=2026-01-04
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>/api/analytics/concurrent-guests/?guest_id=1&amp;start=2026-01-01&amp;end=2026-02-01
+</code></pre></div>
+<p>Список одновременно проживавших клиентов исключает самого заданного клиента. Если гость в разных визитах приезжал из разных городов, возвращаются пары клиент–город; <code>client_count</code> считает уникальных людей.</p>
+<h2 id="_5">Квартальный отчёт<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<p>Фрагмент из <code>hotels/analytics.py</code> ограничивает проживание началом квартала и границей расчёта. Множество идентификаторов исключает повторный подсчёт клиента в одном номере.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="k">for</span> <span class="n">stay</span> <span class="ow">in</span> <span class="n">stays</span><span class="p">:</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>    <span class="n">left</span> <span class="o">=</span> <span class="nb">max</span><span class="p">(</span><span class="n">start</span><span class="p">,</span> <span class="n">stay</span><span class="o">.</span><span class="n">check_in</span><span class="p">)</span>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>    <span class="n">right</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">cutoff</span><span class="p">,</span> <span class="n">stay</span><span class="o">.</span><span class="n">check_out</span> <span class="ow">or</span> <span class="n">cutoff</span><span class="p">)</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>    <span class="n">nights</span> <span class="o">=</span> <span class="nb">max</span><span class="p">((</span><span class="n">right</span> <span class="o">-</span> <span class="n">left</span><span class="p">)</span><span class="o">.</span><span class="n">days</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>    <span class="k">if</span> <span class="n">nights</span><span class="p">:</span>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a>        <span class="n">by_room</span><span class="p">[</span><span class="n">stay</span><span class="o">.</span><span class="n">room_id</span><span class="p">][</span><span class="s2">"client_ids"</span><span class="p">]</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">guest</span><span class="o">.</span><span class="n">pk</span> <span class="k">for</span> <span class="n">guest</span> <span class="ow">in</span> <span class="n">stay</span><span class="o">.</span><span class="n">guests</span><span class="o">.</span><span class="n">all</span><span class="p">())</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a>        <span class="n">by_room</span><span class="p">[</span><span class="n">stay</span><span class="o">.</span><span class="n">room_id</span><span class="p">][</span><span class="s2">"revenue"</span><span class="p">]</span> <span class="o">+=</span> <span class="n">stay</span><span class="o">.</span><span class="n">daily_rate</span> <span class="o">*</span> <span class="n">nights</span>
+</code></pre></div>
+<p><code>GET /api/reports/quarterly/?quarter=1</code>. Год всегда текущий по Europe/Moscow. <code>quarter</code> от 1 до 4, необязательный <code>as_of=YYYY-MM-DD</code> ограничивает расчёт до начала выбранной даты. Значение по умолчанию — сегодня.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="p">{</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="w">  </span><span class="nt">"year"</span><span class="p">:</span><span class="mi">2026</span><span class="p">,</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">  </span><span class="nt">"quarter"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">  </span><span class="nt">"start"</span><span class="p">:</span><span class="s2">"2026-01-01"</span><span class="p">,</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="w">  </span><span class="nt">"end_exclusive"</span><span class="p">:</span><span class="s2">"2026-04-01"</span><span class="p">,</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="w">  </span><span class="nt">"as_of"</span><span class="p">:</span><span class="s2">"2026-12-09"</span><span class="p">,</span>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="w">  </span><span class="nt">"rooms"</span><span class="p">:[{</span><span class="nt">"room_id"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"room_number"</span><span class="p">:</span><span class="s2">"101"</span><span class="p">,</span><span class="nt">"floor"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"revenue"</span><span class="p">:</span><span class="s2">"6000.00"</span><span class="p">,</span><span class="nt">"client_count"</span><span class="p">:</span><span class="mi">1</span><span class="p">}],</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="w">  </span><span class="nt">"floors"</span><span class="p">:[{</span><span class="nt">"number"</span><span class="p">:</span><span class="mi">1</span><span class="p">,</span><span class="nt">"room_count"</span><span class="p">:</span><span class="mi">3</span><span class="p">}],</span>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="w">  </span><span class="nt">"total_revenue"</span><span class="p">:</span><span class="s2">"16500.00"</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="p">}</span>
+</code></pre></div>
+<p>Пример сокращён. Полный ответ содержит все номера и этажи. <a href="../verification/">Проверка расчёта на учебных данных</a>.</p>
+<p><code>GET /api/reports/quarterly/?quarter=1&amp;export=csv</code> скачивает CSV с данными по номерам, этажам и итоговым доходом. Формулы и допущения — в <a href="../model/">описании модели</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["content.code.copy", "navigation.sections", "toc.integrate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
